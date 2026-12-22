@@ -16,6 +16,11 @@ jobs:
           distribution: 'temurin'
           cache: gradle
 
+      - name: Install Gradle
+        run: |
+          sudo apt update
+          sudo apt install -y gradle
+
       - name: Build Debug APK
         run: gradle assembleDebug
 
